@@ -1,0 +1,5 @@
+# Plant Disease Detector
+streamlit
+numpy
+pillow
+tensorflow-cpu
